@@ -1,0 +1,18 @@
+{
+  "scenario": "pso_simple",
+  "panels": [
+    {
+      "name": "wall",
+      "center": [
+        0.58,
+        -0.2,
+        0.92
+      ],
+      "half": [
+        0.05,
+        0.01,
+        0.13
+      ]
+    }
+  ]
+}

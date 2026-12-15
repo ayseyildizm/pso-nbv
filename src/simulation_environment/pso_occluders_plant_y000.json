@@ -1,0 +1,5 @@
+{
+  "scenario": "pso_plant_y000",
+  "note": "PSO-paper plant scenario: no occluder boxes, the plant occludes itself",
+  "panels": []
+}
