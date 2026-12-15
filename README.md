@@ -54,4 +54,4 @@ OCC=pso_complex TARGET=bunny PLANNER=pso ./run_planner.sh
 
 ## Acknowledgements
 
-The GradientNBV baseline come from [gradientnbv](https://github.com/akshaykburusa/gradientnbv) (Burusa et al., ICRA 2024).
+The GradientNBV baseline comes from [gradientnbv](https://github.com/akshaykburusa/gradientnbv) (Burusa et al., ICRA 2024).
